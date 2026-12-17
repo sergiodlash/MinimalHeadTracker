@@ -18,7 +18,7 @@ from pythonosc.udp_client import SimpleUDPClient
 
 # --- settings ---------------------------------------------------------------
 OSC_IP = "127.0.0.1"
-OSC_PORTS = [9000, 9001]        # every port gets the same messages
+OSC_PORTS = [9001, 9002, 9003, 9004]        # every port gets the same messages
 OSC_ADDRESS = "/ypr"            # sends 3 floats: yaw pitch roll
 SMOOTHING = 0.4                 # 0 = none, 0.9 = very smooth/laggy
 SHOW_LANDMARKS = True           # draw face landmarks on the preview
